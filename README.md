@@ -15,6 +15,7 @@ Technologies Covered
 -   Delta Lake
 -   SQL
 
+
 Topics Covered
 
 1.  Databricks fundamentals
