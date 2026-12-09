@@ -62,4 +62,3 @@ This README describes the accompanying interview-preparation notes. It
 is not a substitute for hands-on practice with Databricks and PySpark.
 
 
-
