@@ -2,6 +2,7 @@ DATABRICKS AND PYSPARK INTERVIEW PREPARATION
 
 Overview
 
+
 This document contains beginner-friendly interview questions and answers
 for entry-level Data Engineering roles, with practical examples based on
 data processing scenarios.
