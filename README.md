@@ -7,7 +7,6 @@ for entry-level Data Engineering roles, with practical examples based on
 data processing scenarios.
 
 Technologies Covered
-
 -   Azure Databricks
 -   Apache Spark
 -   PySpark
